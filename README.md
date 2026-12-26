@@ -1,7 +1,17 @@
-# Awesome-Hyperconverged-Database-Storage
-# Awesome-Hyperconverged-Database-Storage
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Hyperconverged Database Storage Banner" width="100%" />
+</p>
 
-## Top Hyperconverged Database Storage Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Hyperconverged-Database-Storage/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome Hyperconverged Database Storage
+
+## 🗄️ Top Hyperconverged Database Storage Ecosystem
 
 
 
@@ -29,79 +39,33 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
 
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
+### 📊 Sector Overview & Market Dynamics
 
+The global Hyperconverged Infrastructure (HCI) and hyperconverged database storage market is estimated at **$19.6B–$21.4B in 2026** (up from ~$16B–$17.3B in 2025), growing at an 11%–23% CAGR. Historically **moderately concentrated** around a few dominant vendors (VMware/Broadcom, Nutanix, Dell VxRail, HPE), the sector is actively shifting toward **greater fragmentation** as virtualization licensing changes drive enterprises to adopt alternative hypervisors, Kubernetes-native storage, and multi-vendor software-defined fabrics.
 
-- **[Oracle Exascale Infrastructure](https://oracle.com)**  
-
-  Hyperconverged, cloud-native database storage architecture pooling RDMA-connected NVMe storage and compute with thin-provisioned clones, smart scan offload, and pay-per-use elasticity.
-
-
-
-- **[Nutanix Cloud Platform (AOS & Nutanix Database Service)](https://nutanix.com)**  
-
-  Enterprise hyperconverged infrastructure unifying distributed software-defined storage (AOS), AHV virtualization, and automated database provisioning/cloning across hybrid clouds.
-
-
-
-- **[VMware vSAN (Broadcom)](https://vmware.com)**  
-
-  Enterprise software-defined storage embedded directly into vSphere hypervisors using Express Storage Architecture (ESA) for high-IOPS NVMe database clusters.
-
-
-
-- **[Dell VxRail](https://dell.com)**  
-
-  Turnkey hyperconverged infrastructure appliance engineered with VMware vSAN delivering automated lifecycle management, NVMe performance, and enterprise database resilience.
-
-
-
-- **[HPE SimpliVity & HPE Alletra dHCI](https://hpe.com)**  
-
-  AI-driven hyperconverged and disaggregated HCI platforms featuring inline deduplication, compression, rapid VM/database backups, and centralized cloud management.
-
-
-
-- **[NetApp HCI & NetApp Trident / Astra](https://netapp.com)**  
-
-  Enterprise hybrid cloud storage and Kubernetes data management platform guaranteeing predictable QoS IOPS, instant database snapshots, and multi-cloud replication.
-
-
-
-- **[Pure Storage Portworx (Portworx Enterprise)](https://portworx.com)**  
-
-  Cloud-native Kubernetes storage and data management platform engineered for stateful databases with synchronous disaster recovery, container-granular volumes, and automated capacity scaling.
-
-
-
-- **[StarWind Virtual SAN (VSAN)](https://starwindsoftware.com)**  
-
-  Hyperconverged storage software mirroring internal NVMe/flash disks across minimal 2- or 3-node clusters using NVMe-oF and iSCSI without requiring external SAN hardware.
-
-
-
-- **[Scale Computing Platform (SC//Platform)](https://scalecomputing.com)**  
-
-  Autonomous hyperconverged infrastructure combining KVM virtualization with SCRIBE self-healing block storage for edge and mid-market database workloads.
-
-
-
-- **[IBM Storage Ceph (Enterprise Ceph)](https://ibm.com)**  
-
-  Enterprise-supported, massively scalable software-defined storage platform unifying block (RBD), file (CephFS), and S3 object storage for cloud-native databases and data lakes.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Dell VxRail](https://dell.com)** | Turnkey HCI appliance engineered with VMware vSAN delivering automated lifecycle management, NVMe performance, and enterprise database resilience. | ~$20,000+ (entry 3-node D/E-Series cluster) | No self-service free tier; guided virtual labs & partner-led hardware PoC available | ~$95.6B (Dell Technologies) |
+| **[IBM Storage Ceph (Enterprise Ceph)](https://ibm.com)** | Enterprise-supported, massively scalable software-defined storage platform unifying block (RBD), file (CephFS), and S3 object storage for cloud-native databases and data lakes. | $0.026/GB/mo (~$26.60/TB/mo) for Ceph Pro | 60-day free trial for IBM Storage Ceph Pro (14-day access for hands-on training labs) | ~$62.8B (IBM) |
+| **[Oracle Exascale Infrastructure](https://oracle.com)** | Hyperconverged, cloud-native database storage architecture pooling RDMA-connected NVMe storage and compute with thin-provisioned clones, smart scan offload, and pay-per-use elasticity. | ~$1.23/ECPU/hr (License Included) or ~$0.30/ECPU/hr (BYOL) + ~$0.36/GB/mo filesystem storage | Not in Always Free tier; $300 OCI free trial credit for 30 days (ExaDB-XS requires 8 ECPU min) | ~$57.4B (Oracle) |
+| **[VMware vSAN (Broadcom)](https://vmware.com)** | Enterprise software-defined storage embedded directly into vSphere hypervisors using Express Storage Architecture (ESA) for high-IOPS NVMe database clusters. | ~$135/core/yr (VVF, includes 0.25 TiB/core; 16-core/CPU min) or ~$350/core/yr (VCF, includes 1 TiB/core) | 60-day to 90-day full-featured evaluation mode out of the box | ~$51.6B (Broadcom) |
+| **[HPE SimpliVity & HPE Alletra dHCI](https://hpe.com)** | AI-driven hyperconverged and disaggregated HCI platforms featuring inline deduplication, compression, rapid VM/database backups, and centralized cloud management. | ~$25,000+ (entry-level hardware/software appliance quote) | No self-service free tier; online GreenLake software demos & partner-led paid PoC available | ~$30.1B (HPE) |
+| **[NetApp HCI & NetApp Trident / Astra](https://netapp.com)** | Enterprise hybrid cloud storage and Kubernetes data management platform guaranteeing predictable QoS IOPS, instant database snapshots, and multi-cloud replication. | $0 for Trident CSI (open-source); Astra/HCI via enterprise quote | Trident is free forever (open-source); 90-day evaluation license for Astra Control Center (30-day cloud data service trials) | ~$6.5B (NetApp) |
+| **[Pure Storage Portworx (Portworx Enterprise)](https://portworx.com)** | Cloud-native Kubernetes storage and data management platform engineered for stateful databases with synchronous disaster recovery, container-granular volumes, and automated capacity scaling. | Per worker node/yr or PAYG node-hours (Enterprise); $0 for Essentials | Portworx Essentials free forever: max 5 worker nodes, 500 volumes, 5–10 TiB capacity, 30 containers/node | ~$3.2B (Pure Storage) |
+| **[Nutanix Cloud Platform (AOS & Nutanix Database Service)](https://nutanix.com)** | Enterprise hyperconverged infrastructure unifying distributed software-defined storage (AOS), AHV virtualization, and automated database provisioning/cloning across hybrid clouds. | Per-physical-CPU-core 1–5 yr subscription (NCI Starter/Pro/Ultimate) | Nutanix Community Edition free forever (non-production); 30-day free trial for NC2 on AWS/Azure/GCP | ~$2.2B (Nutanix) |
+| **[Scale Computing Platform (SC//Platform)](https://scalecomputing.com)** | Autonomous hyperconverged infrastructure combining KVM virtualization with SCRIBE self-healing block storage for edge and mid-market database workloads. | ~$3,300/node/yr (~$5,600+ for 3-node Essentials bundle) | Guided free trial & PoC of SC//HyperCore available upon request | ~$50M–$100M est. (Scale Computing) |
+| **[StarWind Virtual SAN (VSAN)](https://starwindsoftware.com)** | Hyperconverged storage software mirroring internal NVMe/flash disks across minimal 2- or 3-node clusters using NVMe-oF and iSCSI without requiring external SAN hardware. | Custom capacity/term-based subscription (quote-based) | StarWind VSAN Free forever: capped at 5 TB HA-replicated capacity (1-yr renewable); 30-day unlimited Enterprise trial | ~$20M–$50M est. (StarWind) |
 
 
 
